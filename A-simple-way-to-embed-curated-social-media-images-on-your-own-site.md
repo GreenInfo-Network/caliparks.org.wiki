@@ -4,7 +4,7 @@ The power of [CaliParks.org](http://CaliParks.org) lies in the hundreds of thous
 
 With so many photos and so many parks, we couldn't possibly curate the feeds for all these parks. Luckily, in our experience since launching the site in February 2015, just a tiny fraction of images are of-topic or offensive. And when they're truly offensive, the hosting sites (Instagram and Flickr at the moment) do a surprisingly good job of nixing images in violation of their terms.
 
-Even so, park agencies can't easily include unfiltered feeds from their parks. some common practices, like college kids drinking beer in a picnic area, may not be the thing the park wants to highlight in particular.
+Even so, park agencies can't easily include unfiltered feeds from their parks. Some common practices, like college kids drinking beer in a picnic area, may not be the thing the park wants to highlight in particular.
 
 Luckily there are really easy, off-the-shelf tools anyone can use to make their own curated image collections to embed on their park pages.
 
@@ -36,7 +36,7 @@ Pinterest makes a range of simple plugins that make it ridiculously easy to pin 
 
 Next, you have to find some images. You probably want about a dozen per park to start. Keep in mind that things you pin might get removed by the image owners (like someone makes their account private, deletes an image, etc.), so you want enough to start with that a few might get deleted and it won't be a problem.
 
-[CaliParks](http://Caliparks.org) is a great place to look for images! (Just be sure to pin from the source page for each photo, vs. the overall park page on CaliParks.)
+[CaliParks](http://Caliparks.org) is a great place to look for images! (Just be sure to click through to Instagram or Flickr and pin from the source page for each photo, vs. the overall park page on CaliParks.)
 
 ![03-findphotos](https://cloud.githubusercontent.com/assets/1423200/10593953/f6d1fb48-767c-11e5-8489-0be379f810ad.png)
 
