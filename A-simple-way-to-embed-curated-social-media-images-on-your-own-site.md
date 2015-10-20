@@ -93,6 +93,6 @@ The key to quick rollout of a lot of boards would be:
 
 1. Use a spreadsheet with the same IDs your website uses to identify each park, and tie that to the board URLs. That way, your web developers can easily pull out just the unique board name (like `mount-diablo-state-park`) and store that value in your Content Management System, while the overall code for assembling the embed can be stored in your site template.
 
-2. Use that or another spreadsheet, ideally a shared Google Doc or similar, to track which boards have been made, which have images, and who is responsibile for curating those boards.
+2. Use that or another spreadsheet, ideally a shared Google Doc or similar, to track which boards have been made, which have images, and who is responsible for curating those boards.
 
 [Here's an example of what a sheet like that could look like](https://docs.google.com/spreadsheets/d/17JeDSU0zph-EIFpWFl3LACoyaHL-RopLZK2aC6dzD_8/edit#gid=0).
