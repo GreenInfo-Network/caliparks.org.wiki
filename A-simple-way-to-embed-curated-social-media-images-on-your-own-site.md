@@ -1,6 +1,6 @@
 ## Adding social media images to your park pages
 
-The power of [CaliParks.org](http://CaliParks.org) lies in the hundreds of thousands of of images we've harvested from social media within California's nearly 12,000 parks. These image tell the ongoing story of how all kinds of people use parks, from photographers taking sunset photos to parents photographing their children to couples taking selfies after climbing to the top of a summit.
+The power of [CaliParks.org](http://CaliParks.org) lies in the hundreds of thousands of of images we've harvested from social media within California's nearly 12,000 parks. These images tell the ongoing story of how all kinds of people use parks, from photographers taking sunset photos to parents photographing their children to couples taking selfies after climbing to the top of a summit.
 
 With so many photos and so many parks, we couldn't possibly curate the feeds for all these parks. Luckily, in our experience since launching the site in February 2015, just a tiny fraction of images are of-topic or offensive. And when they're truly offensive, the hosting sites (Instagram and Flickr at the moment) do a surprisingly good job of nixing images in violation of their terms.
 
@@ -40,15 +40,15 @@ Next, you have to find some images. You probably want about a dozen per park to 
 
 ![03-findphotos](https://cloud.githubusercontent.com/assets/1423200/10593953/f6d1fb48-767c-11e5-8489-0be379f810ad.png)
 
-But you can also find images on directly on Flickr or Instagram and of course you can pin images on any other website as well. This approach is very agnostic about sources: If your cooperating organization has a great photo gallery that's maybe build with old tech, no worries. Just pin their images and you'll be able to showcase them.
+But you can also find images on directly on Flickr or Instagram and of course you can pin images on any other website as well. This approach is very agnostic about sources: If your cooperating organization has a great photo gallery that's maybe built with old tech, no worries. Just pin their images and you'll be able to showcase them.
 
 ![04-pinphotos](https://cloud.githubusercontent.com/assets/1423200/10593952/f6d1a1f2-767c-11e5-905d-97b0282b619e.png)
 
-Be sure to select the appropriate board. Once you choose a park board the first time, Pinterest rememebrs your choice until you select a different board, which is handy for plowing through a lot iof images park by park.
+Be sure to select the appropriate board. Once you choose a park board the first time, Pinterest remembers your choice until you select a different board, which is handy for plowing through a lot of images park by park.
 
 ## Make the widget
 
-Now that you have a board full of images, it's time to make your widget. You have to do this only once per board. When you pin more images in the future,they'll show up automatically. Note that in many organizations, this step (building the widget) would be done by your web developers, though the basic settings are quite easy for anyone mildly technical to try out.
+Now that you have a board full of images, it's time to make your widget. You have to do this only once per board. When you pin more images in the future, they'll show up automatically. Note that in many organizations, this step (building the widget) would be done by your web developers, though the basic settings are quite easy for anyone mildly technical to try out.
 
 Pinterest provides a pretty easy, and very flexible, [widget builder](https://developers.pinterest.com/tools/widget-builder/#do_embed_board). You can experiment with different sizes and configurations until you find the one that works best with your site design.
 
