@@ -59,7 +59,7 @@ Once the widget is looking good, grab the embed code and place it in your page o
 
 (We have some notes at the end of this post about how this might scale in a production environment.)
 
-## Example board in place on Mount Diablo State Park's page}
+## Example board in place on Mount Diablo State Park's page
 
 To test out the process, we did a full round trip including embedding the widget in the existing sidebar on a static version of the official page for [Mount Diablo State Park](http://danrademacher.github.io/parktest/).
 
