@@ -1,10 +1,10 @@
 ## Adding social media images to your park pages
 
-The power of [CaliParks.org](http://CaliParks.org) lies in the hundreds of thousands of of images we've harvested from social media within California's nearly 12,000 parks. These images tell the ongoing story of how all kinds of people use parks, from photographers taking sunset photos to parents photographing their children to couples taking selfies after climbing to the top of a summit.
+The power of [CaliParks.org](http://CaliParks.org) lies in the hundreds of thousands of images we've harvested from social media within California's nearly 12,000 parks. These images tell the ongoing story of how all kinds of people use parks, from photographers taking sunset photos to parents photographing their children to couples taking selfies after climbing to the top of a summit.
 
-With so many photos and so many parks, we couldn't possibly curate the feeds for all these parks. Luckily, in our experience since launching the site in February 2015, just a tiny fraction of images are of-topic or offensive. And when they're truly offensive, the hosting sites (Instagram and Flickr at the moment) do a surprisingly good job of nixing images in violation of their terms.
+With so many photos and so many parks, we couldn't possibly curate the feeds for all these parks. Luckily, in our experience since launching the site in February 2015, just a tiny fraction of images are off-topic or offensive. And when they're truly offensive, Instagram does a surprisingly good job of nixing images in violation of their terms.
 
-Even so, park agencies can't easily include unfiltered feeds from their parks. Some common practices, like college kids drinking beer in a picnic area, may not be the thing the park wants to highlight in particular.
+Even so, we recognize that park agencies really can't include unfiltered feeds from their parks. Some common practices, like college kids drinking beer in a picnic area, may not be the thing the park wants to highlight in particular.
 
 Luckily there are really easy, off-the-shelf tools anyone can use to make their own curated image collections to embed on their park pages.
 
@@ -14,7 +14,7 @@ Our suggested method relies on a combination of Pinterest and Instagram, and the
 
 1. Make a dedicated board on Pinterest for each park you want to curate.
 2. Install Pinterest's browser plug-in to make pinning really easy from anywhere on the internet
-3. Find and pin images ([Caliparks.org](http://Caliparks.org) is a great place to look!)
+3. Find and pin images ([Caliparks.org](http://Caliparks.org) is a great place to start!)
 4. Use Pinterest's widget-builder to make a nice embedded widget to include on your park page.
 
 ## Make a Pinterest board
@@ -36,11 +36,11 @@ Pinterest makes a range of simple plugins that make it ridiculously easy to pin 
 
 Next, you have to find some images. You probably want about a dozen per park to start. Keep in mind that things you pin might get removed by the image owners (like someone makes their account private, deletes an image, etc.), so you want enough to start with that a few might get deleted and it won't be a problem.
 
-[CaliParks](http://Caliparks.org) is a great place to look for images! (Just be sure to click through to Instagram or Flickr and pin from the source page for each photo, vs. the overall park page on CaliParks.)
+[CaliParks](http://Caliparks.org) is a great place to look for images! (Just be sure to click through to Instagram and pin from the source page for each photo, vs. the overall park page on CaliParks.)
 
 ![03-findphotos](https://cloud.githubusercontent.com/assets/1423200/10593953/f6d1fb48-767c-11e5-8489-0be379f810ad.png)
 
-But you can also find images on directly on Flickr or Instagram and of course you can pin images on any other website as well. This approach is very agnostic about sources: If your cooperating organization has a great photo gallery that's maybe built with old tech, no worries. Just pin their images and you'll be able to showcase them.
+You can also find images on directly on Flickr or Instagram and of course you can pin images on any other website as well (including your own). This approach is very agnostic about sources: If your cooperating organization has a great photo gallery that's maybe built with old tech, no worries. Just pin their images and you'll be able to showcase them.
 
 ![04-pinphotos](https://cloud.githubusercontent.com/assets/1423200/10593952/f6d1a1f2-767c-11e5-905d-97b0282b619e.png)
 
