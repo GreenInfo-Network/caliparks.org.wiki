@@ -36,7 +36,7 @@ Pinterest makes a range of simple plugins that make it ridiculously easy to pin 
 
 Next, you have to find some images. You probably want about a dozen per park to start. Keep in mind that things you pin might get removed by the image owners (like someone makes their account private, deletes an image, etc.), so you want enough to start with that a few might get deleted and it won't be a problem.
 
-[CaliParks](http://Caliparks.org) is a great place to look for images! (Just be sure to click through to Instagram and pin from the source page for each photo, vs. the overall park page on CaliParks.)
+[CaliParks](http://Caliparks.org) is a great place to look for images!
 
 ![03-findphotos](https://cloud.githubusercontent.com/assets/1423200/10593953/f6d1fb48-767c-11e5-8489-0be379f810ad.png)
 
