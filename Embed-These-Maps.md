@@ -4,7 +4,7 @@ To embed these maps in your own site, you can use Leaflet or the Google Maps Jav
 var map = L.map('map').setView([38.579, -121.491], 8);
 
 L.tileLayer('http://{s}.map.parks.stamen.com/{z}/{x}/{y}.png', {
-    attribution: 'Map tiles by Stamen Design, data &copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
+    attribution: 'Map tiles by <a href="http://stamen.com">Stamen Design</a>, data &copy; <a href="http://osm.org/copyright">OpenStreetMap</a> contributors'
 }).addTo(map);
 ```
 
